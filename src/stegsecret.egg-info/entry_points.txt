@@ -1,0 +1,2 @@
+[console_scripts]
+stegsecret = stegsecret.cli:main
